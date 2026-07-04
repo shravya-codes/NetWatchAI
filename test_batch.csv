@@ -1,0 +1,9 @@
+scenario,duration,protocol_type,service,src_bytes,dst_bytes,land,wrong_fragment,urgent,hot,num_failed_logins,logged_in,num_compromised,count,srv_count,serror_rate,rerror_rate,same_srv_rate,diff_srv_rate,dst_host_count,dst_host_srv_count
+Normal Traffic,10,tcp,http,1000,2000,0,0,0,0,0,1,0,10,10,0.0,0.0,1.0,0.0,100,100
+DoS Attack,0,udp,http,50,0,1,2,0,0,0,0,0,450,450,1.0,0.0,1.0,0.0,250,250
+Probe Attack,5,icmp,dns,200,200,0,0,0,1,0,0,0,150,20,0.0,0.8,0.1,0.7,200,20
+R2L Attack,100,tcp,ftp,8000,500,0,0,0,5,3,1,2,10,10,0.0,0.0,0.8,0.1,50,30
+U2R Attack,50,tcp,ssh,2000,1500,0,0,2,20,1,1,5,5,5,0.0,0.0,0.8,0.1,20,10
+Normal Traffic,15,tcp,http,1200,1800,0,0,0,0,0,1,0,8,8,0.0,0.0,1.0,0.0,90,90
+DoS Attack,0,udp,http,30,0,1,3,0,0,0,0,0,500,500,1.0,0.0,1.0,0.0,255,255
+Probe Attack,3,icmp,dns,100,100,0,0,0,0,0,0,0,200,15,0.0,0.9,0.1,0.8,210,15
