@@ -59,7 +59,6 @@ streamlit run app.py
 ## ⚠️ Limitations
 - Trained on synthetic data generated to mirror NSL-KDD-style attack patterns (chosen over raw NSL-KDD/KDD99 for cleaner CSV workflows and full control over class balance) — real-world traffic is noisier, so performance on live captured data may differ from the 100% seen here
 - 100% accuracy reflects clean class separation in the synthetic generation logic, not a claim of production-level robustness; next step is testing against real or noisier traffic samples
-- **[FILL IN — anything else you know is a gap, e.g. real-time packet capture not yet supported]**
 
 ## 🔗 Links
 - Live App: [netwatchai.streamlit.app](https://netwatchai.streamlit.app/)
